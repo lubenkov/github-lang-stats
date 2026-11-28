@@ -7,11 +7,11 @@ Runs on schedule via GitHub Actions.
 <!-- LANGS:START -->
 | Rank | Language | Repos | Share |
 |---:|---|---:|---|
-| 🥇 | C++ | 4 | ████░░░░░░ 40% |
-| 🥈 | Python | 2 | ██░░░░░░░░ 20% |
-| 🥉 | TypeScript | 2 | ██░░░░░░░░ 20% |
-| 4 | Go | 1 | █░░░░░░░░░ 10% |
-| 5 | JavaScript | 1 | █░░░░░░░░░ 10% |
+| 🥇 | C++ | 2 | ██░░░░░░░░ 25% |
+| 🥈 | Python | 2 | ██░░░░░░░░ 25% |
+| 🥉 | TypeScript | 2 | ██░░░░░░░░ 25% |
+| 4 | Go | 1 | █░░░░░░░░░ 12% |
+| 5 | JavaScript | 1 | █░░░░░░░░░ 12% |
 
-_Primary languages across 13 public repos · updated 2026-11-28 08:01 UTC via GitHub REST API_
+_Primary languages across 11 public repos · updated 2026-11-28 20:18 UTC via GitHub REST API_
 <!-- LANGS:END -->
